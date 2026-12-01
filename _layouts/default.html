@@ -9,7 +9,7 @@
 {% assign home_url = home_routes[locale] | default: home_routes.en %}
 {% assign portfolio_url = portfolio_routes[locale] | default: portfolio_routes.en %}
 {% assign contact_url = contact_routes[locale] | default: contact_routes.en %}
-{% capture document_title %}{{ page.title }} · {{ site.title }}{% endcapture %}
+{% capture document_title %}{{ page.title }} | {{ site.title }}{% endcapture %}
 {% assign document_description = page.description | default: site.description %}
 <!doctype html>
 <html lang="{{ locale }}">
