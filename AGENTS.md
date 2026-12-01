@@ -17,7 +17,6 @@ TJ Electro provides residential electrical services from Almere. The site uses J
 - `index.html`, `portfolio.html`, and `contact.html` are the English entry points. Their Chinese and Dutch counterparts are under `zh/` and `nl/`. All three locales share `_layouts/default.html` and the templates in `_includes/pages/`.
 - `_data/i18n/en.yml`, `_data/i18n/zh.yml`, and `_data/i18n/nl.yml` contain site copy, including services, qualifications, pricing, and terms. `_data/contact.yml` contains public contact details. `_data/portfolio.yml` contains projects and their translations.
 - `_data/routes.yml` maps pages across locales. Site-wide styles live in `assets/css/style.scss`. The WeChat dialog and copy button behavior live in `assets/js/contact.js`.
-- `home-battery.html` and `ev-charger.html` and their counterparts in `zh/` and `nl/` share `_includes/pages/energy-service.html`. Their copy lives under `energy` in the locale files. `_data/energy.yml` contains brand names and links; `_data/service_areas.yml` feeds visible coverage and Service JSON-LD. `sitemap.xml` uses the routes table, so register new pages there in all three languages.
 
 ## Site changes
 

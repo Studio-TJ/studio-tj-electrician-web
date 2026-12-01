@@ -17,7 +17,6 @@ TJ Electro 是一家常驻 Almere 的住宅电工公司。本站使用 Jekyll、
 - `index.html`、`portfolio.html`、`contact.html` 是英文入口，`zh/` 和 `nl/` 下分别是对应的中文和荷兰语入口。三个语言版本共用 `_layouts/default.html` 和 `_includes/pages/` 中的模板。
 - `_data/i18n/en.yml`、`_data/i18n/zh.yml` 和 `_data/i18n/nl.yml` 保存网站文案，包括服务、资质、收费和条款。`_data/contact.yml` 保存公开联系方式，`_data/portfolio.yml` 保存项目案例及其翻译。
 - `_data/routes.yml` 维护各页面的语言切换路由。全站样式在 `assets/css/style.scss`，微信弹窗和复制按钮的行为在 `assets/js/contact.js`。
-- `home-battery.html`、`ev-charger.html` 及其在 `zh/`、`nl/` 下的对应入口共用 `_includes/pages/energy-service.html`，文案位于语言文件的 `energy` 下。`_data/energy.yml` 保存品牌名称和链接；`_data/service_areas.yml` 同时提供可见的服务地区列表和 Service JSON-LD。`sitemap.xml` 使用路由表生成，因此新增页面时需在路由表中登记三种语言。
 
 ## 网站修改约定
 

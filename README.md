@@ -110,8 +110,7 @@ card falls back to English.
 ## Website translations
 
 The website is available in English at `/`, Simplified Chinese at `/zh/`, and
-Dutch at `/nl/`. Each language has a home, portfolio, contact, home battery,
-and EV charger page. The
+Dutch at `/nl/`. Each language has a home, portfolio, and contact page. The
 language switcher uses `_data/routes.yml` to link to the same page in the other
 languages.
 
@@ -125,48 +124,38 @@ three page versions and their language links before publishing.
 
 ## Search visibility
 
-The home battery and EV charger pages share `_includes/pages/energy-service.html`.
-Their copy lives under `energy` in each locale file; `coverage` contains the
-shared service-area text. Brand names and manufacturer links live in
-`_data/energy.yml`. `_data/service_areas.yml` supplies both the visible area list
-and the service areas in JSON-LD. Areas are places served, not branch offices.
-Almere is the base; Amsterdam, Utrecht, their surroundings and the northern
-Netherlands are the current geographic focus.
+SEO changes use the existing home, portfolio and contact pages in all three
+languages. Keep their visible copy, layout and navigation labels as approved;
+new pages, content sections and manufacturer links need a separate content brief.
+Page titles and search descriptions are set in each entry point. The shared
+layout emits canonical URLs, language alternatives, social metadata and
+Organization/WebSite/WebPage JSON-LD. `_data/service_areas.yml` stores the
+owner-confirmed geographic focus for Organization data, not office locations.
 
-| Search intent | Dutch terms | English terms | Dutch page |
-| --- | --- | --- | --- |
-| Residential storage | thuisbatterij, thuisaccu, energieopslag voor thuis, batterijopslag, zonne-energie opslaan, thuisbatterij inclusief installatie | home battery, residential battery storage, home energy storage, solar battery installation | `/nl/thuisbatterij/` |
-| Home EV charging | laadpaal thuis, laadpaal installeren, laadpunt, laadstation, wallbox, slim laden, dynamische load balancing | home EV charger, charging point, wallbox installation, smart charging, dynamic load balancing | `/nl/laadpaal/` |
-| Brand and local enquiries | FoxESS / Sigenergy + thuisbatterij; Zaptec / Raedian / Wallbox / Easee + laadpaal; service + Almere / Amsterdam / Utrecht | brand + home battery / EV charger; service + location | The relevant service page |
+| Focus | Dutch terms | English terms |
+| --- | --- | --- |
+| Residential storage | thuisbatterij, thuisaccu, energieopslag voor thuis, batterijopslag, zonne-energie opslaan | home battery, residential battery storage, home energy storage, solar battery |
+| Home EV charging | laadpaal thuis, laadpaal installeren, laadpunt, laadstation, wallbox, slim laden | home EV charger, charging point, wallbox installation, smart charging |
 
-These are semantic targets, not measured search volumes or ranking forecasts.
-Use the terms naturally in useful content. Do not generate near-identical city
-pages, hide keywords, invent local offices or claim manufacturer authorization.
-Keep actual pricing, qualifications and warranties consistent with the home page.
+The owner's brand focus is FoxESS and Sigenergy for storage, and Zaptec, Raedian,
+Wallbox and Easee for EV charging. The geographic focus is Almere, Amsterdam,
+Utrecht and their surroundings, and the northern Netherlands. These guide the
+existing pages' metadata and future content planning. They are semantic targets,
+not measured search volumes or guaranteed rankings. Do not insert hidden keyword
+lists or structured product claims unsupported by the visible page. Metadata
+alone does not replace useful on-page content for competitive brand/city searches.
 
-`sitemap.xml` is generated from `_data/routes.yml` and enabled locales, with
-reciprocal language alternatives. Register every new public page there in all
-three languages. `robots.txt` points crawlers to the sitemap. Navigation uses
-stable URLs; build-version query strings are reserved for CSS and JavaScript.
-The shared layout emits canonical URLs, language alternatives, social metadata,
-and Organization/WebSite/WebPage JSON-LD, plus Service data on service pages.
-No street address or opening hours have been supplied, so the site does not
-claim eligibility for Google's LocalBusiness rich results.
-
+`sitemap.xml` uses `_data/routes.yml` and enabled locales to list the nine
+existing pages, with matching language alternatives. `robots.txt` links to it.
+Navigation uses stable URLs; build-version query strings are reserved for assets.
 After deploying, submit `https://tjelectro.nl/sitemap.xml` in
-[Google Search Console](https://search.google.com/search-console/) and inspect
-the Dutch service URLs for indexing. Search Console verification and sitemap
-submission require access to the owner's property and are not automated here.
-Maintain a verified Google Business Profile with accurate service areas and
-genuine project photos and reviews; repository changes do not update that profile.
-Search visibility is not guaranteed. Google's local results also consider
-relevance, distance and prominence, so a service-area list alone cannot secure
-high rankings in every town.
+[Google Search Console](https://search.google.com/search-console/) and check the
+existing Dutch home page's indexing. This repository does not verify Search
+Console ownership or update a Google Business Profile.
 
-References: [Google SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide),
-[localized page versions](https://developers.google.com/search/docs/specialty/international/localized-versions),
-[local ranking](https://support.google.com/business/answer/7091), and
-[LocalBusiness structured data requirements](https://developers.google.com/search/docs/appearance/structured-data/local-business).
+References: [Google's search snippets](https://developers.google.com/search/docs/appearance/snippet),
+[structured data guidelines](https://developers.google.com/search/docs/appearance/structured-data/sd-policies),
+and [local ranking](https://support.google.com/business/answer/7091).
 
 ---
 

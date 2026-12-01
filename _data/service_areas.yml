@@ -1,4 +1,4 @@
-# Shared by visible service-area copy and Service structured data.
+# Owner-confirmed geographic focus for Organization structured data.
 # These are service areas, not office locations.
 - type: "City"
   name: "Almere"

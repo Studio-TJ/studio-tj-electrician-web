@@ -1,6 +1,6 @@
 {% assign locale = page.lang | default: site.default_locale | default: site.lang | default: 'en' %}
 {% assign strings = site.data.i18n[locale] | default: site.data.i18n.en %}
-{% comment %}Keep header navigation and its assets on the same Pages build.{% endcomment %}
+{% comment %}Cache-bust assets while keeping navigation URLs stable.{% endcomment %}
 {% assign build_version = site.time | date: '%s' %}
 {% assign current_routes = site.data.routes[page.translation_key] %}
 {% assign home_routes = site.data.routes.home %}
@@ -112,10 +112,6 @@
         <div>
           <strong>TJ Electro</strong>
           <span>{{ strings.site.footer_service }}</span>
-          <nav class="footer-services" aria-label="{{ strings.energy.heading | escape }}">
-            <a href="{{ site.data.routes.home_battery[locale] | relative_url }}">{{ strings.energy.home_battery.link_label }}</a>
-            <a href="{{ site.data.routes.ev_charger[locale] | relative_url }}">{{ strings.energy.ev_charger.link_label }}</a>
-          </nav>
         </div>
         <div class="footer-meta">
           <span>{{ strings.site.registration }}</span>

@@ -13,6 +13,11 @@
       "logo": {{ '/assets/images/tj-electro-logo.svg' | absolute_url | jsonify }},
       "email": {{ site.data.contact.email.address | jsonify }},
       "telephone": {{ site.data.contact.phone.display | jsonify }},
+      "areaServed": [
+        {% for area in site.data.service_areas %}
+          {"@type": {{ area.type | jsonify }}, "name": {{ area.name | jsonify }}}{% unless forloop.last %},{% endunless %}
+        {% endfor %}
+      ],
       "contactPoint": {
         "@type": "ContactPoint",
         "contactType": "customer enquiries",
@@ -38,23 +43,6 @@
       "isPartOf": {"@id": {{ website_id | jsonify }}},
       "about": {"@id": {{ organization_id | jsonify }}}
     }
-    {% if page.translation_key == 'home_battery' or page.translation_key == 'ev_charger' %},
-    {
-      "@type": "Service",
-      "@id": {{ page.url | absolute_url | append: '#service' | jsonify }},
-      "url": {{ page.url | absolute_url | jsonify }},
-      "name": {{ strings.energy[page.translation_key].heading | jsonify }},
-      "serviceType": {{ strings.energy[page.translation_key].link_label | jsonify }},
-      "description": {{ document_description | jsonify }},
-      "provider": {"@id": {{ organization_id | jsonify }}},
-      "mainEntityOfPage": {"@id": {{ webpage_id | jsonify }}},
-      "areaServed": [
-        {% for area in site.data.service_areas %}
-          {"@type": {{ area.type | jsonify }}, "name": {{ area.name | jsonify }}}{% unless forloop.last %},{% endunless %}
-        {% endfor %}
-      ]
-    }
-    {% endif %}
   ]
 }
 </script>
