@@ -100,7 +100,7 @@ brew install imagemagick
 
 ## 联系方式
 
-📧 邮箱 `info@studiotj.cc`
+📧 邮箱 `info@tjelectro.nl`
 
 如方便，请附上现场照片或视频，以便更快估价。
 

@@ -10,7 +10,7 @@
 
 ## 项目概况
 
-TJ Electro 是一家常驻 Almere 的住宅电工公司。本站使用 Jekyll、Liquid、SCSS 和原生 JavaScript，按 GitHub Pages 配置构建，域名为 `electro.studiotj.cc`。修改时优先复用现有模板、样式和数据文件。
+TJ Electro 是一家常驻 Almere 的住宅电工公司。本站使用 Jekyll、Liquid、SCSS 和原生 JavaScript，按 GitHub Pages 配置构建，域名为 `tjelectro.nl`。修改时优先复用现有模板、样式和数据文件。
 
 ## 从哪里改
 

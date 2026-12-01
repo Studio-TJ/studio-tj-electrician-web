@@ -124,7 +124,7 @@ three page versions and their language links before publishing.
 
 ## Contact
 
-📧 Email: info@studiotj.cc
+📧 Email: info@tjelectro.nl
 
 (Please include photos/videos if possible for faster estimation)
 

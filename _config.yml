@@ -19,7 +19,7 @@ locales:
     label: "Nederlands"
     enabled: true
     path_prefix: "/nl"
-url: "https://electro.studiotj.cc"
+url: "https://tjelectro.nl"
 baseurl: ""
 formspark_form_id: "feCs7Xlf2"
 exclude:

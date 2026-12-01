@@ -10,7 +10,7 @@
 
 ## Project overview
 
-TJ Electro provides residential electrical services from Almere. The site uses Jekyll, Liquid, SCSS, and vanilla JavaScript. It is configured for GitHub Pages at `electro.studiotj.cc`. Reuse the existing templates, styles, and data files.
+TJ Electro provides residential electrical services from Almere. The site uses Jekyll, Liquid, SCSS, and vanilla JavaScript. It is configured for GitHub Pages at `tjelectro.nl`. Reuse the existing templates, styles, and data files.
 
 ## Where to make changes
 
