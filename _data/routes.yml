@@ -10,3 +10,11 @@ contact:
   en: "/contact/"
   zh: "/zh/contact/"
   nl: "/nl/contact/"
+home_battery:
+  en: "/home-battery/"
+  zh: "/zh/home-battery/"
+  nl: "/nl/thuisbatterij/"
+ev_charger:
+  en: "/ev-charger/"
+  zh: "/zh/ev-charger/"
+  nl: "/nl/laadpaal/"

@@ -3,7 +3,7 @@ plugins:
 - jekyll-remote-theme
 
 title: "TJ Electro"
-description: "Reliable residential electrical services in Almere, with clear communication in English and Chinese."
+description: "Home battery and EV charger installation from Almere, serving Amsterdam, Utrecht and the northern Netherlands. Contact in English or Chinese."
 lang: en
 default_locale: en
 locales:
@@ -26,3 +26,5 @@ exclude:
   - AGENTS.md
   - AGENTS_zh.md
   - README_zh.md
+  - README.md
+  - scripts

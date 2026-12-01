@@ -9,11 +9,7 @@
 {% assign home_url = home_routes[locale] | default: home_routes.en %}
 {% assign portfolio_url = portfolio_routes[locale] | default: portfolio_routes.en %}
 {% assign contact_url = contact_routes[locale] | default: contact_routes.en %}
-{% if page.translation_key == 'home' %}
-  {% assign document_title = site.title %}
-{% else %}
-  {% capture document_title %}{{ page.title }} · {{ site.title }}{% endcapture %}
-{% endif %}
+{% capture document_title %}{{ page.title }} · {{ site.title }}{% endcapture %}
 {% assign document_description = page.description | default: site.description %}
 <!doctype html>
 <html lang="{{ locale }}">
@@ -21,7 +17,7 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>{{ document_title }}</title>
+    <title>{{ document_title | escape }}</title>
     <meta name="description" content="{{ document_description | escape }}">
     <meta name="theme-color" content="#0b0e0a">
     <meta name="color-scheme" content="dark">
@@ -43,12 +39,19 @@
     <link rel="icon" type="image/svg+xml" sizes="any" href="{{ '/assets/images/tj-electro-logo.svg' | relative_url }}">
 
     <meta property="og:type" content="website">
+    <meta property="og:site_name" content="{{ site.title | escape }}">
+    {% case locale %}
+      {% when 'nl' %}<meta property="og:locale" content="nl_NL">
+      {% when 'zh' %}<meta property="og:locale" content="zh_CN">
+      {% else %}<meta property="og:locale" content="en_GB">
+    {% endcase %}
     <meta property="og:title" content="{{ document_title | escape }}">
     <meta property="og:description" content="{{ document_description | escape }}">
     <meta property="og:url" content="{{ page.url | absolute_url }}">
-    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:card" content="summary">
     <meta name="twitter:title" content="{{ document_title | escape }}">
     <meta name="twitter:description" content="{{ document_description | escape }}">
+    {% include structured-data.html %}
 
     <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}?v={{ build_version }}">
     {% if current_routes %}
@@ -61,7 +64,7 @@
 
     <div class="site-shell">
       <header class="site-header">
-        <a class="brand" href="{{ home_url | relative_url }}?v={{ build_version }}" aria-label="{{ strings.site.home_label | escape }}">
+        <a class="brand" href="{{ home_url | relative_url }}" aria-label="{{ strings.site.home_label | escape }}">
           <img class="brand-logo" src="{{ '/assets/images/tj-electro-logo.svg' | relative_url }}" width="48" height="48" alt="">
           <span class="brand-copy">
             <strong>TJ ELECTRO</strong>
@@ -71,9 +74,9 @@
 
         <div class="header-actions">
           <nav class="site-nav" aria-label="{{ strings.site.navigation_label | escape }}">
-            <a href="{{ home_url | relative_url }}?v={{ build_version }}"{% if page.translation_key == 'home' %} class="is-active" aria-current="page"{% endif %}>{{ strings.nav.home }}</a>
-            <a href="{{ portfolio_url | relative_url }}?v={{ build_version }}"{% if page.translation_key == 'portfolio' %} class="is-active" aria-current="page"{% endif %}>{{ strings.nav.portfolio }}</a>
-            <a href="{{ contact_url | relative_url }}?v={{ build_version }}"{% if page.translation_key == 'contact' %} class="is-active" aria-current="page"{% endif %}>{{ strings.nav.contact }}</a>
+            <a href="{{ home_url | relative_url }}"{% if page.translation_key == 'home' %} class="is-active" aria-current="page"{% endif %}>{{ strings.nav.home }}</a>
+            <a href="{{ portfolio_url | relative_url }}"{% if page.translation_key == 'portfolio' %} class="is-active" aria-current="page"{% endif %}>{{ strings.nav.portfolio }}</a>
+            <a href="{{ contact_url | relative_url }}"{% if page.translation_key == 'contact' %} class="is-active" aria-current="page"{% endif %}>{{ strings.nav.contact }}</a>
           </nav>
 
           {% if current_routes %}
@@ -91,7 +94,7 @@
                     {% if alternate_locale == locale %}
                       <span aria-current="true">{{ alternate_config.label | escape }}</span>
                     {% else %}
-                      <a href="{{ alternate_url | relative_url }}?v={{ build_version }}" hreflang="{{ alternate_locale }}" lang="{{ alternate_locale }}">{{ alternate_config.label | escape }}</a>
+                      <a href="{{ alternate_url | relative_url }}" hreflang="{{ alternate_locale }}" lang="{{ alternate_locale }}">{{ alternate_config.label | escape }}</a>
                     {% endif %}
                   {% endif %}
                 {% endfor %}
@@ -109,6 +112,10 @@
         <div>
           <strong>TJ Electro</strong>
           <span>{{ strings.site.footer_service }}</span>
+          <nav class="footer-services" aria-label="{{ strings.energy.heading | escape }}">
+            <a href="{{ site.data.routes.home_battery[locale] | relative_url }}">{{ strings.energy.home_battery.link_label }}</a>
+            <a href="{{ site.data.routes.ev_charger[locale] | relative_url }}">{{ strings.energy.ev_charger.link_label }}</a>
+          </nav>
         </div>
         <div class="footer-meta">
           <span>{{ strings.site.registration }}</span>

@@ -168,3 +168,97 @@ contact:
     description: "Met een paar duidelijke foto's of een korte video kan ik de situatie al voor mijn bezoek beter inschatten."
     details_heading: "Wat ik graag van u hoor"
     details: "Uw locatie, een korte beschrijving van de klus en wanneer u het werk wilt laten uitvoeren."
+
+coverage:
+  eyebrow: "Werkgebied"
+  heading: "Vanuit Almere naar Amsterdam, Utrecht en Noord-Nederland"
+  intro: "Vanuit Almere werk ik aan thuisbatterijen, laadpalen en elektrische installaties voor woningen in de regio en rond Amsterdam en Utrecht. Ook projecten in Noord-Nederland zijn welkom."
+  list_label: "Werkgebied"
+  details: "Zoekt u een thuisbatterij-installateur of een elektricien voor een laadpaal in uw omgeving? Stuur uw postcode en projectgegevens, dan bespreken we de werkzaamheden, reisafstand en planning."
+  action: "Bespreek een project in uw regio"
+energy:
+  eyebrow: "Energie voor thuis"
+  heading: "Thuisbatterijen en laadpalen"
+  intro: "Een thuisaccu of laadpaal laten installeren vanuit Almere, voor projecten in Amsterdam, Utrecht en Noord-Nederland."
+  action: "Vraag een installatieofferte aan"
+  brands_eyebrow: "Merken"
+  brand_links_note: "Deze links openen de websites van de fabrikanten voor productinformatie. Het model en de installatievereisten bespreken we voor uw project."
+  preparation_heading: "Wat is nodig voor een installatieofferte?"
+  quote_note: "De offerte hangt af van de apparatuur, kabelroute, groepenkast en werkzaamheden in uw woning. Stuur deze gegevens om een passende installatie te bespreken."
+  related_heading: "Gerelateerde diensten en projecten"
+  home_battery:
+    link_label: "Thuisbatterij installeren"
+    heading: "Thuisbatterij installeren in Almere en omgeving"
+    intro: "Een thuisbatterij laten plaatsen in Almere, Amsterdam of Utrecht? Ik installeer thuisaccu’s en energieopslagsystemen, met de focus op FoxESS en Sigenergy. Ook projecten in Noord-Nederland zijn bespreekbaar."
+    card_description: "Thuisbatterijen, thuisaccu’s en batterijopslag voor zonne-energie, met aandacht voor de bestaande elektrische installatie in uw woning."
+    card_action: "Meer over thuisbatterij-installatie"
+    details_label: "Energieopslag voor thuis"
+    sections:
+      -
+        heading: "Zonne-energie opslaan voor later"
+        text: "Een thuisbatterij slaat elektriciteit op voor gebruik op een ander moment. Bij een geschikte zonnepaneleninstallatie kan een thuisaccu helpen om meer eigen zonnestroom te gebruiken. Opslagcapaciteit, stroomverbruik en beschikbaar laadvermogen moeten samen worden bekeken."
+      -
+        heading: "Thuisaccu, omvormer en groepenkast"
+        text: "Een thuisbatterij installeren vraagt meer dan alleen de accu plaatsen. De bestaande omvormer, groepenkast, aansluiting en kabelroute bepalen hoe het energieopslagsysteem kan worden aangesloten. Stuur foto’s van uw apparatuur om de werkzaamheden en eventuele aanpassingen te bespreken."
+      -
+        heading: "Energiebeheer en noodstroom"
+        text: "De instellingen voor energiebeheer bepalen wanneer de batterij laadt en ontlaadt. Wilt u ook noodstroom bij een stroomstoring? Geef dat aan bij uw aanvraag: daarvoor zijn geschikte onderdelen en een specifieke inrichting nodig. Niet iedere thuisbatterij-installatie biedt standaard noodstroom."
+    brands_heading: "FoxESS en Sigenergy thuisbatterijen"
+    brands_intro: "Voor thuisbatterijen richt ik mij op FoxESS en Sigenergy. We bespreken de accu, omvormer en het energiebeheer in samenhang met uw zonnepanelen, stroomverbruik en de beschikbare ruimte voor installatie."
+    brand_suffix: "thuisbatterijen"
+    preparation:
+      - "Uw postcode of woonplaats en wat u met de thuisbatterij wilt bereiken."
+      - "Foto’s van de groepenkast, beoogde batterijlocatie en kabelroute."
+      - "Het model van uw zonnepanelenomvormer, indien aanwezig, en uw stroomverbruik of een bestaand apparatuurvoorstel."
+    faq_heading: "Veelgestelde vragen over thuisbatterijen"
+    faqs:
+      -
+        question: "Kan een thuisbatterij bij mijn bestaande zonnepanelen?"
+        answer: "Dat kan mogelijk, maar de compatibiliteit moet worden beoordeeld. De bestaande omvormer, elektrische aansluiting en het gekozen batterijsysteem bepalen of extra apparatuur of aanpassingen nodig zijn. Stuur het omvormermodel en foto’s mee bij uw aanvraag."
+      -
+        question: "Hoeveel kWh moet mijn thuisaccu hebben?"
+        answer: "Dat hangt af van wanneer u stroom opwekt en verbruikt, het benodigde vermogen en de beschikbare ruimte. Alleen uw jaarverbruik bepaalt niet welke opslagcapaciteit past. Stuur uw verbruiksgegevens om een geschikte configuratie te bespreken."
+      -
+        question: "Wat kost een thuisbatterij inclusief installatie?"
+        answer: "Er is geen vaste installatieprijs voor iedere woning. Het batterijsysteem, de omvormer, kabelroute, aanpassingen aan de groepenkast en eventuele noodstroomvoorziening bepalen de offerte. Neem contact op met uw locatie en apparatuurgegevens voor een projectofferte."
+      -
+        question: "Installeert u ook thuisbatterijen buiten Almere?"
+        answer: "Ja. Projecten in Amsterdam, Utrecht en omgeving en in Noord-Nederland zijn bespreekbaar. Stuur uw postcode, zodat we de werkzaamheden, reisafstand en planning kunnen afstemmen."
+  ev_charger:
+    link_label: "Laadpaal installeren"
+    heading: "Laadpaal installeren in Almere en omgeving"
+    intro: "Een laadpaal thuis laten plaatsen in Almere, Amsterdam of Utrecht? Ik werk aan laadpuntinstallaties met Zaptec, Raedian, Wallbox en Easee. Ook aanvragen uit Noord-Nederland zijn welkom."
+    card_description: "Laadpalen voor thuis, laadpunten aan de muur en slimme laadoplossingen, inclusief beoordeling van de groepenkast en kabelroute."
+    card_action: "Meer over laadpaal-installatie"
+    details_label: "Een laadpunt voor thuis"
+    sections:
+      -
+        heading: "Een laadpunt op uw oprit"
+        text: "Een laadpaal voor thuis, ook wel een wallbox of laadstation, vraagt om een installatie die past bij uw auto, parkeerplek en stroomaansluiting. De montageplaats, kabellengte en route vanaf de groepenkast maken deel uit van de beoordeling."
+      -
+        heading: "Laden op één of drie fasen"
+        text: "Het beschikbare laadvermogen hangt af van uw auto, laadpaal en huisaansluiting. We bekijken de groepenkast, bekabeling en beveiliging voordat we bepalen welke installatie geschikt is. Een hoger vermogen op de laadpaal betekent niet automatisch dat uw auto op dat vermogen kan laden."
+      -
+        heading: "Slim laden en dynamische load balancing"
+        text: "Dynamische load balancing kan het laadvermogen aanpassen aan het overige stroomverbruik in huis, als de gekozen apparatuur dit ondersteunt. Geef wensen voor laden op zonnestroom of andere slimme laadfuncties aan, zodat compatibiliteit, meting en extra hardware kunnen worden gecontroleerd."
+    brands_heading: "Laadpalen van Zaptec, Raedian, Wallbox en Easee"
+    brands_intro: "Op deze merken richt ik mij bij aanvragen voor thuisladen. Het model, de elektrische aansluiting en gewenste slimme laadfuncties bepalen de installatie. In de projecten vindt u ook een uitgevoerde installatie van een Zaptec Go 2."
+    brand_suffix: "laadpalen"
+    preparation:
+      - "Uw postcode of woonplaats, automodel en eventueel het gewenste laadpaalmerk."
+      - "Foto’s van de groepenkast, parkeerplek en beoogde montageplaats."
+      - "De geschatte kabelafstand en of u load balancing of laden op zonnestroom wilt."
+    faq_heading: "Veelgestelde vragen over laadpalen"
+    faqs:
+      -
+        question: "Heb ik een driefasenaansluiting nodig voor een laadpaal?"
+        answer: "Niet iedere installatie heeft drie fasen nodig. Het geschikte laadvermogen hangt af van uw huisaansluiting, auto en laadpaal. Stuur de aansluitgegevens en foto’s van de groepenkast om de mogelijkheden te bespreken."
+      -
+        question: "Kan een laadpaal laden met stroom van zonnepanelen?"
+        answer: "Laden op zonnestroom is mogelijk met geschikte apparatuur en instellingen. Laadpaal, meter en energiebeheer moeten op elkaar aansluiten. Geef aan welke zonnepanelenapparatuur en laadpaal u heeft of wilt laten installeren."
+      -
+        question: "Wat bepaalt de kosten van een laadpaal inclusief installatie?"
+        answer: "De laadpaal, kabellengte, montagewerkzaamheden, aanpassingen aan de groepenkast en apparatuur voor load balancing bepalen de prijs. De offerte is gebaseerd op de installatie bij u thuis en niet alleen op de laadpaal."
+      -
+        question: "Kan ik een laadpaal laten installeren in Amsterdam of Utrecht?"
+        answer: "Ja. Vanuit Almere neem ik projecten aan in Amsterdam, Utrecht en omgeving. Installaties in Noord-Nederland zijn ook bespreekbaar. Stuur uw postcode en foto’s van de gewenste installatie."

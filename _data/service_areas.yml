@@ -1,0 +1,14 @@
+# Shared by visible service-area copy and Service structured data.
+# These are service areas, not office locations.
+- type: "City"
+  name: "Almere"
+- type: "City"
+  name: "Amsterdam"
+- type: "City"
+  name: "Utrecht"
+- type: "AdministrativeArea"
+  name: "Flevoland"
+- type: "AdministrativeArea"
+  name: "Noord-Holland"
+- type: "Place"
+  name: "Noord-Nederland"

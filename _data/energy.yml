@@ -1,0 +1,16 @@
+home_battery:
+  brands:
+    - name: "FoxESS"
+      url: "https://www.fox-ess.com/"
+    - name: "Sigenergy"
+      url: "https://www.sigenergy.com/nl/products/sigenstor"
+ev_charger:
+  brands:
+    - name: "Zaptec"
+      url: "https://www.zaptec.com/nl/laadoplossingen/thuis-laden"
+    - name: "Raedian"
+      url: "https://www.raedian.com/product-neo/"
+    - name: "Wallbox"
+      url: "https://wallbox.com/"
+    - name: "Easee"
+      url: "https://easee.com/en/products/ev-chargers/charge-up/"

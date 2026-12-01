@@ -1,0 +1,27 @@
+---
+layout: null
+permalink: /sitemap.xml
+---
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  {% for route_entry in site.data.routes %}
+    {% assign translations = route_entry[1] %}
+    {% for locale_entry in site.locales %}
+      {% assign language = locale_entry[0] %}
+      {% assign config = locale_entry[1] %}
+      {% if config.enabled and translations[language] %}
+        <url>
+          <loc>{{ translations[language] | absolute_url | xml_escape }}</loc>
+          {% for alternate_entry in site.locales %}
+            {% assign alternate_language = alternate_entry[0] %}
+            {% assign alternate_config = alternate_entry[1] %}
+            {% if alternate_config.enabled and translations[alternate_language] %}
+              <xhtml:link rel="alternate" hreflang="{{ alternate_language }}" href="{{ translations[alternate_language] | absolute_url | xml_escape }}"/>
+            {% endif %}
+          {% endfor %}
+          <xhtml:link rel="alternate" hreflang="x-default" href="{{ translations[site.default_locale] | absolute_url | xml_escape }}"/>
+        </url>
+      {% endif %}
+    {% endfor %}
+  {% endfor %}
+</urlset>
